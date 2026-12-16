@@ -2,8 +2,6 @@
 
 namespace Jitendra\Lqext;
 
-use Illuminate\Support\Facades\Redis;
-
 class ServiceProvider extends \Illuminate\Support\ServiceProvider
 {
     /**
@@ -55,24 +53,6 @@ class ServiceProvider extends \Illuminate\Support\ServiceProvider
                 }
             );
         }
-        /**
-         * @see readme.md
-         */
-        // if ($config['queue']['enable']) {
-        //     $this->app->extend(
-        //         'queue',
-        //         function (\Illuminate\Contracts\Queue\Factory $factory) use ($config) {
-        //             return new QueueManager(
-        //                 $factory,
-        //                 new RedisStorage(
-        //                     Redis::connection($config['queue']['redis']['connection']),
-        //                     $this->app->log,
-        //                 ),
-        //                 $this->app->log
-        //             );
-        //         }
-        //     );
-        // }
     }
 
     /**
